@@ -1,0 +1,12 @@
+{
+  "agents": {
+    "icp_company_finder": {
+      "agent_id": "6996c9bcfee7859ce82fcdcc",
+      "name": "ICP Company Finder Agent"
+    },
+    "prospect_finder": {
+      "agent_id": "6996c9bd7494ecec4107669a",
+      "name": "Prospect Finder Agent"
+    }
+  }
+}

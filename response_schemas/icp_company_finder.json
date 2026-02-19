@@ -1,0 +1,20 @@
+{
+  "agent_name": "ICP Company Finder Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "companies": [
+      {
+        "name": "string",
+        "domain": "string",
+        "industry": "string",
+        "employee_count": "string",
+        "description": "string",
+        "location": "string",
+        "founded_year": "string"
+      }
+    ],
+    "summary": "string"
+  }
+}

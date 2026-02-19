@@ -1,0 +1,19 @@
+{
+  "agent_name": "Prospect Finder Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "prospects": [
+      {
+        "name": "string",
+        "job_title": "string",
+        "email": "string",
+        "linkedin_url": "string",
+        "phone": "string",
+        "department": "string"
+      }
+    ],
+    "summary": "string"
+  }
+}

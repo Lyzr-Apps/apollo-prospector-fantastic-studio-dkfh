@@ -1,0 +1,44 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User ICP Criteria",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "icp_company_finder",
+      "type": "Agent",
+      "label": "ICP Company Finder Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6996c9bcfee7859ce82fcdcc"
+    },
+    {
+      "id": "prospect_finder",
+      "type": "Agent",
+      "label": "Prospect Finder Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6996c9bd7494ecec4107669a"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Results Display",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "icp_company_finder"
+    },
+    {
+      "source": "icp_company_finder",
+      "target": "prospect_finder"
+    },
+    {
+      "source": "prospect_finder",
+      "target": "output_node"
+    }
+  ]
+}

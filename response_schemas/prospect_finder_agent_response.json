@@ -1,0 +1,34 @@
+{
+  "agent_name": "Prospect Finder Agent",
+  "agent_id": "6996c9bd7494ecec4107669a",
+  "description": "Takes a selected company and searches Apollo for relevant contacts within that organization, filtering by job titles and roles relevant to AI/app builder buyers. Returns prospect details including name, title, email, and LinkedIn URL.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "prospects": [
+      {
+        "name": "string",
+        "job_title": "string",
+        "email": "string",
+        "linkedin_url": "string",
+        "phone": "string",
+        "department": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "prospects": [
+      {
+        "name": "sample string",
+        "job_title": "sample string",
+        "email": "sample string",
+        "linkedin_url": "sample string",
+        "phone": "sample string",
+        "department": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}

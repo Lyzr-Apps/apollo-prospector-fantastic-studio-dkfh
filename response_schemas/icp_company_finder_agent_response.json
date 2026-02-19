@@ -1,0 +1,36 @@
+{
+  "agent_name": "ICP Company Finder Agent",
+  "agent_id": "6996c9bcfee7859ce82fcdcc",
+  "description": "Takes user-defined ICP criteria (industry, company size, keywords) and searches Apollo for matching organizations. Returns enriched company profiles including name, domain, size, industry, description, and location.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "companies": [
+      {
+        "name": "string",
+        "domain": "string",
+        "industry": "string",
+        "employee_count": "string",
+        "description": "string",
+        "location": "string",
+        "founded_year": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "companies": [
+      {
+        "name": "sample string",
+        "domain": "sample string",
+        "industry": "sample string",
+        "employee_count": "sample string",
+        "description": "sample string",
+        "location": "sample string",
+        "founded_year": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}
